@@ -50,6 +50,7 @@
 - **gopl.io repo** - https://github.com/adonovan/gopl.io
 - **Cornell CS 6120: Advanced Compilers Self-Guided Course** - https://www.cs.cornell.edu/courses/cs6120/2025fa/self-guided/
 - Introduction to Compilers and Language Design - https://dthain.github.io/books/compiler/compilerbook.pdf
+- byte-sized-algorithms - https://byte-sized-algorithms.vercel.app/#/big-o/1
 
 ## Hardware / Embedded / Architecture
 
