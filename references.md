@@ -88,3 +88,37 @@
 - **The Modern Software** - https://themodernsoftware.dev/
 - ** https://beej.us/guide/bgnet0/ https://beej.us/guide/
 - ** CS 329Z: Engineering AI Agents - https://cs329z.stanford.edu/
+
+
+## FPGA / Low-Latency Hardware
+
+- **Parallel Programming for FPGAs — Ryan Kastner, Janarbek Matai, Stephen Neuendorffer** — [PDF](https://arxiv.org/pdf/1805.03648?utm_source=chatgpt.com)
+- **The Zynq Book — Louise H. Crockett et al.** — [PDF](https://www.zynqbook.com/php/getDownload.php?req=0&utm_source=chatgpt.com)
+- **The Zynq Book Tutorials** — [PDF](https://www.zynqbook.com/php/getDownload.php?req=1&utm_source=chatgpt.com)
+- **Verilog HDL and FPGA: A Practical Approach to Digital and Logic Design — Komsan Kanjanasit** — [PDF](https://raw.githubusercontent.com/komsan-k/verilog-fpga-ebook/main/Book-977-114-DLD.pdf?utm_source=chatgpt.com)
+- **Data Processing on FPGAs — Jens Teubner & René Mueller** — [PDF](https://odbms.org/wp-content/uploads/2014/03/Data-Processing-on-FPGAs.pdf?utm_source=chatgpt.com)
+
+## FPGA + HFT
+
+- **High Frequency Trading Acceleration Using FPGAs — Christian Leber, Benjamin Geib, Heiner Litz** — [PDF](https://hlitz.github.io/papers/hft_fpga.pdf?utm_source=chatgpt.com)
+- **A Low-Latency Library in FPGA Hardware for High-Frequency Trading — John W. Lockwood et al.** — [PDF](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1558733/download-documents?artifactId=GkAl5vfc9GAWtesB2_Fb3mb7eYANWLC1bwVELMWl0Ro6EBnKmYpUgD8&utm_source=chatgpt.com)
+- **Low Latency Book Handling in FPGA for High Frequency Trading — Milan Dvořák, Jan Kořenek** — [PDF](https://www.fit.vut.cz/research/result-file/c111582/279267/DDECS_2014_HFT_Dvorak.pdf)
+- **Low-Latency Ethernet Communications on FPGA SoC for High Frequency Trading — Rudy Osuna, Brandon Reponte, Leeza Gutierrez Ramirez** — [PDF](https://kastner.ucsd.edu/wp-content/uploads/2025/06/admin/highfrequencytrading.pdf?utm_source=chatgpt.com)
+- **Build Fast, Trade Fast: FPGA-Based High-Frequency Trading Using High-Level Synthesis — Andrew Boutros et al.** — [PDF](https://www.researchgate.net/publication/322943748_Build_fast_trade_fast_FPGA-based_high-frequency_trading_using_high-level_synthesis?utm_source=chatgpt.com)
+
+## HFT / Algorithmic Trading / Market Microstructure
+
+- **Securities Trading: Principles and Procedures — Joel Hasbrouck** — [PDF](https://pages.stern.nyu.edu/~jh4/STPP/drafts/STPPms14c.pdf)
+- **Lecture Notes on Market Microstructure and Algorithmic Trading — Fayçal Drissi, University of Oxford** — [PDF](https://fdr0903.github.io/files/HFT_2024___Oxford___lecture_notes_2024.pdf)
+- **Financial Market Microstructure — Stefano Lovo, HEC Paris** — [PDF](https://people.hec.edu/lovo/wp-content/uploads/sites/28/2025/02/FMM-_L1_intorduction.pdf)
+- **Market Microstructure: Quote Driven Markets — Stefano Lovo** — [PDF](https://people.hec.edu/lovo/wp-content/uploads/sites/28/2025/03/QDM.pdf)
+- **Order Driven Markets: Static Models — Stefano Lovo** — [PDF](https://people.hec.edu/lovo/wp-content/uploads/sites/28/2021/03/Order-driven-Markets.pdf)
+- **Empirical Market Microstructure — Joel Hasbrouck (Teaching Notes/Draft)** — [PDF](https://www.acsu.buffalo.edu/~keechung/MGF743/Readings/Hasbrouck%27s%20book.pdf?utm_source=chatgpt.com)
+- **Prices, Price Processes, Volume and Their Information: A Survey of the Market Microstructure Literature — Markus Brunnermeier** — [PDF](https://www.fmg.ac.uk/sites/default/files/2020-09/dp270_0.pdf?utm_source=chatgpt.com)
+
+## HFT Research
+
+- **Automated Trading in Futures Markets — CFTC** — [PDF](https://www.cftc.gov/sites/default/files/2019-04/ATS_White_Paper_2015_ada.pdf?utm_source=chatgpt.com)
+- **High-Frequency Trading Synchronizes Prices in Financial Markets — Austin Gerig, SEC** — [PDF](https://www.sec.gov/files/dera-wp-hft-synchronizes.pdf?utm_source=chatgpt.com)
+- **High Frequency Traders and Asset Prices — Jakša Cvitanić & Andrei Kirilenko** — [PDF](https://www.cftc.gov/sites/default/files/idc/groups/public/%40newsroom/documents/file/tac_071410_binder.pdf?utm_source=chatgpt.com)
+- **Algorithmic Trading: Issues and Preliminary Evidence — Thierry Foucault** — [PDF](https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781118673553.ch1?utm_source=chatgpt.com)
